@@ -11,7 +11,7 @@ POST
 ### API Request
 ``"Content-Type : multipart/form-data"  ``  
 
-``GETメソッド``
+``POSTメソッド``
 
 | Name | Type | Description |  Example |
 | ------- | ------- | ------- | ------- |
