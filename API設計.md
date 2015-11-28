@@ -4,6 +4,11 @@
 
 
 ## 画像登録 
+<b>エンドポイント</b>
+```bash
+/registration
+```
+
 事前にユーザーにクローゼット内の服データを登録する。
 形式はリクエスト、レスポンス共にマルチパート  
 POST  
@@ -70,6 +75,11 @@ Content-type: multipart/mixed, boundary=cccc
 推薦情報をサーバー側に送信  
 レスポンスに服画像がかえってくる
 GET
+<b>エンドポイント</b>
+```bash
+/recommendation
+```
+
 
 ### API Request
 
