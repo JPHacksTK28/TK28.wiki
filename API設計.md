@@ -20,8 +20,8 @@ POST
 
 | Name | Type | Description |  Example |
 | ------- | ------- | ------- | ------- |
-| **center-x** | *integer* |  切り出すポイントのx座標 <br> <b> required </b> | <b>required</b> | `50` |
-| **center-y** | *integer* | 切り出すポイントのy座標  <br> <b> required </b> | <b>required</b> | `50` |
+| **center_x** | *integer* |  切り出すポイントのx座標 <br> <b> required </b> | <b>required</b> | `50` |
+| **center_y** | *integer* | 切り出すポイントのy座標  <br> <b> required </b> | <b>required</b> | `50` |
 | **images** | *file* | 画像データ |  <b>required</b>   | `xxx.jpg` |
 
 リクエストデータサンプル
