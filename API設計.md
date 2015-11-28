@@ -124,26 +124,11 @@ HTTPリクエスト
 
 
 ```json
-{
-    "data":[  
-    {
-      "Tops":[
-        {
-          "ResponseNo": 1,
-          "url": "http://hogehoge.png"
-          },
-          {
-            "ResponseNo": 2,
-            "url": "http://hogehoge.png"
-            }
-       ],
-       "Bottoms":[
-         {
-           "ResponseNo": 3,
-                     "url": "http://hogehoge.png"
-         }
-       ]
-     }
-   ]
-}
+[
+  ["0f8c51b2e6aa.png", "91"],
+  ["a86fe0d2247e.png", "56"],
+  ["766fbcb5a9e1.png", "23"],
+  ["c801dfa7e855.png", "10"],
+  ["c083de5e25fa.png", "5"],
+]
 ```  
