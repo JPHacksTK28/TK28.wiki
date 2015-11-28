@@ -125,10 +125,10 @@ HTTPリクエスト
 
 ```json
 [
-  ["0f8c51b2e6aa.png", "91"],
-  ["a86fe0d2247e.png", "56"],
-  ["766fbcb5a9e1.png", "23"],
-  ["c801dfa7e855.png", "10"],
-  ["c083de5e25fa.png", "5"],
+  ["/images/0f8c51b2e6aa.png", "91"],
+  ["/images/a86fe0d2247e.png", "56"],
+  ["/images/766fbcb5a9e1.png", "23"],
+  ["/images/c801dfa7e855.png", "10"],
+  ["/images/c083de5e25fa.png", "5"],
 ]
 ```  
